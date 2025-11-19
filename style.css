@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  background: #131313;
+  margin: 0;
+  /* Removes default browser margin */
+  height: 100vh;
+  /* Ensures body takes full height for centering */
+  overflow: hidden;
+  /* Prevents scrollbars */
+}
+
+/* 1. Center the Main Container */
+.main-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  /* Shortened syntax */
+  display: flex;
+  flex-direction: column;
+  /* Stacks clock on top of date */
+  align-items: center;
+  /* Centers them horizontally */
+  width: 100%;
+  /* Ensures it doesn't get squashed */
+}
+
+/* 2. Clock Container - Removed 'absolute' so it stacks above Date */
+.clock {
+  display: flex;
+  justify-content: center;
+  /* Ensures blocks stay centered on mobile */
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  margin-bottom: 40px;
+  /* Adds space between Clock and Date */
+}
+
+.heading {
+  font-size: 30px;
+  color: #f5f5f5;
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  text-align: center;
+  margin-bottom: 10px;
+  /* Space between text "Hours" and the box */
+}
+
+.time {
+  background-color: #090909;
+  color: #ffffff;
+  font-size: 120px;
+  width: 150px;
+  margin: 0 10px;
+  /* Space between the black boxes */
+  text-align: center;
+  border-radius: 15px;
+  /* Slight curve on edges looks modern */
+  padding: 10px 0;
+  /* Adds breathing room inside box */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  /* Adds depth */
+}
+
+/* 3. Date Text Styles */
+.date-text {
+  font-family: "Jost", sans-serif;
+  font-size: 30px;
+  /* Adjusted to fit better under clock */
+  color: #f5f5f5;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: 300;
+  /* Makes it look elegant */
+}
+
+/* Optional: Mobile Responsiveness */
+@media (max-width: 600px) {
+  .time {
+    font-size: 60px;
+    width: 80px;
+  }
+
+  .heading {
+    font-size: 18px;
+  }
+
+  .date-text {
+    font-size: 18px;
+  }
+}
